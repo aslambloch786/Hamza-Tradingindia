@@ -1,38 +1,50 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hamza Trading | Fresh Water Fish Export</title>
-<meta name="description" content="Hamza Trading - Fresh and chilled scampi, tilapia, singara, soll, rahu, katla and other freshwater fish from Rajkot, India.">
+<title>HAMZA TRADING | Freshwater Scampi</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f5f8f7;color:#172b29;line-height:1.6}
-header{background:#082e29;color:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-size:25px;font-weight:bold;color:#e7c77b}
-nav a{color:white;text-decoration:none;margin:0 10px}
-.hero{background:linear-gradient(120deg,#073a32,#147568);color:white;padding:85px 7%;text-align:center}
-.hero h1{font-size:clamp(36px,6vw,60px);line-height:1.15}
-.hero p{font-size:19px;margin:20px auto;max-width:650px}
-.btn{display:inline-block;background:#e7c77b;color:#17352e;padding:13px 25px;border-radius:7px;text-decoration:none;font-weight:bold;margin:8px}
-section{padding:55px 7%}
-h2{text-align:center;font-size:32px;margin-bottom:28px;color:#0c5145}
-.about{text-align:center;max-width:800px;margin:auto}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.product{background:white;padding:25px;border-radius:12px;box-shadow:0 4px 18px #00000010;text-align:center}
-.product .fish{font-size:45px}
-.product h3{color:#116454;margin:10px}
-.contact{background:#e4efeb;text-align:center}
-.contact p{margin:10px}
-footer{background:#082e29;color:white;text-align:center;padding:25px}
+body{font-family:Georgia,serif;background:#f8faf8;color:#18352d}
+header{padding:15px 6%;background:white;display:flex;justify-content:space-between;align-items:center}
+.logo{font:bold 22px Arial;color:#075b45}
+.logo span{color:#c6a34e}
+nav a{margin-left:14px;text-decoration:none;color:#18352d;font-size:13px}
+.hero{background:linear-gradient(120deg,#064638,#08745e);color:white;padding:65px 7%;text-align:center}
+.hero h1{font-size:clamp(35px,7vw,55px);line-height:1.2}
+.hero h1 span{color:#f0d58e}
+.hero p{margin:20px auto;max-width:600px;line-height:1.8}
+.btn{display:inline-block;background:#e6c779;color:#17392e;padding:13px 22px;text-decoration:none;border-radius:6px;font-weight:bold;margin:7px}
+.section{padding:55px 7%;text-align:center}
+h2{color:#075b45;font-size:30px;margin-bottom:15px}
+.gold{height:3px;width:50px;background:#c6a34e;margin:18px auto 25px}
+.intro{max-width:750px;margin:auto;color:#687a72;line-height:1.8}
+.hero-photo{width:100%;max-width:650px;height:330px;object-fit:cover;border-radius:12px;margin-top:30px;border:5px solid #ffffff50}
+.products{background:#f0f5f1}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}
+.card{background:white;padding:25px 12px;border-radius:10px;box-shadow:0 5px 18px #0000000b}
+.card h3{color:#075b45;margin:10px 0}
+.card p{font-size:13px;color:#687a72;line-height:1.6}
+.icon{font-size:30px}
+.contact{background:#e7f0eb;padding:55px 7%;text-align:center}
+.contact p{margin:10px;color:#586e64}
+footer{background:#073d31;color:white;text-align:center;padding:22px}
+footer span{color:#e6c779}
+@media(max-width:600px){
+header{flex-direction:column;gap:12px}
+nav a{margin:0 7px}
+.grid{grid-template-columns:repeat(2,1fr)}
+.hero{padding:48px 6%}
+.hero-photo{height:250px}
+}
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">HAMZA TRADING</div>
+<div class="logo">HAMZA <span>TRADING</span></div>
 <nav>
 <a href="#home">Home</a>
 <a href="#about">About</a>
@@ -41,45 +53,46 @@ footer{background:#082e29;color:white;text-align:center;padding:25px}
 </nav>
 </header>
 
-<div class="hero" id="home">
-<p>WELCOME TO HAMZA TRADING</p>
-<h1>Fresh Water Fish<br>Export & Supply</h1>
-<p>We deal in fresh and chilled scampi, tilapia and a variety of freshwater fish from India.</p>
+<section class="hero" id="home">
+<p style="color:#e6c779;letter-spacing:3px">WELCOME TO HAMZA TRADING</p>
+<h1>Premium Large-Size<br><span>Freshwater Scampi</span></h1>
+<p>Freshwater Scampi for Hotels, Restaurants and Wholesale Buyers. Quality-focused supply from Rajkot, Gujarat across India.</p>
 <a class="btn" href="#products">Explore Products</a>
 <a class="btn" href="#contact">Contact Us</a>
-</div>
-
-<section id="about">
-<div class="about">
-<h2>About Hamza Trading</h2>
-<p>Hamza Trading is based in Rajkot, Gujarat, India. We deal in fresh and chilled freshwater fish products and aim to connect quality fish supply with buyers.</p>
-<p>For product availability, specifications and export inquiries, please contact us.</p>
-</div>
+<img class="hero-photo" src="images/scampi.jpg" alt="Fresh large freshwater Scampi">
 </section>
 
-<section id="products">
+<section class="section" id="about">
+<h2>About Hamza Trading</h2>
+<div class="gold"></div>
+<p class="intro">Based in Madhapar, Rajkot, Gujarat, India. We focus on fresh and chilled freshwater fish products, with special attention to large-size Scampi for hotels, restaurants and bulk buyers.</p>
+</section>
+
+<section class="section products" id="products">
 <h2>Our Products</h2>
-<div class="products">
-<div class="product"><div class="fish">🦐</div><h3>Fresh Scampi</h3><p>Fresh and chilled scampi supply. Contact us for availability.</p></div>
-<div class="product"><div class="fish">🐟</div><h3>Tilapia</h3><p>Freshwater tilapia. Ask us for product details.</p></div>
-<div class="product"><div class="fish">🐟</div><h3>Rahu (Rohu)</h3><p>Freshwater fish supply.</p></div>
-<div class="product"><div class="fish">🐟</div><h3>Katla</h3><p>Freshwater fish supply.</p></div>
-<div class="product"><div class="fish">🐠</div><h3>Singara & Soll</h3><p>Freshwater fish varieties.</p></div>
-<div class="product"><div class="fish">🐟</div><h3>Murgal</h3><p>Freshwater fish supply.</p></div>
+<div class="gold"></div>
+<p class="intro">Contact us for current sizes, availability and wholesale rates.</p>
+<div class="grid">
+<div class="card"><div class="icon">🦐</div><h3>Large Scampi</h3><p>Premium freshwater prawns for hotel and restaurant kitchens.</p></div>
+<div class="card"><div class="icon">🐟</div><h3>Tilapia</h3><p>Freshwater fish wholesale supply.</p></div>
+<div class="card"><div class="icon">🐟</div><h3>Rohu</h3><p>Freshwater Rohu fish supply.</p></div>
+<div class="card"><div class="icon">🐟</div><h3>Katla</h3><p>Freshwater Katla fish supply.</p></div>
+<div class="card"><div class="icon">🐠</div><h3>Singara & Soll</h3><p>Freshwater fish varieties.</p></div>
+<div class="card"><div class="icon">🐟</div><h3>Murgal</h3><p>Freshwater Murgal fish supply.</p></div>
 </div>
 </section>
 
 <section class="contact" id="contact">
-<h2>Contact Hamza Trading</h2>
-<p><strong>Location:</strong> Madhapar, Rajkot, Gujarat, India</p>
-<p><strong>Email:</strong> hamzatrading654@gmail.com</p>
-<p>For wholesale, export and product inquiries, email us.</p>
-<a class="btn" href="mailto:hamzatrading654@gmail.com?subject=Hamza%20Trading%20Inquiry">Send Inquiry</a>
+<h2>Hotel & Restaurant Inquiry</h2>
+<div class="gold"></div>
+<p><b>HAMZA TRADING</b></p>
+<p>Madhapar, Rajkot, Gujarat, India</p>
+<p>Email: hamzatrading654@gmail.com</p>
+<a class="btn" href="mailto:hamzatrading654@gmail.com?subject=Scampi%20Wholesale%20Inquiry">Send Inquiry</a>
 </section>
 
 <footer>
-<p>© 2026 Hamza Trading. All Rights Reserved.</p>
-<p>Rajkot, Gujarat, India</p>
+© 2026 <span>HAMZA TRADING</span>. All Rights Reserved.
 </footer>
 
 </body>
