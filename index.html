@@ -14,9 +14,16 @@ display:flex;justify-content:space-between;
 align-items:center;position:sticky;top:0;z-index:10;
 box-shadow:0 2px 10px #0001
 }
-.logo{font-size:22px;font-weight:bold;color:#075b45}
-.logo span{color:#c6a34e}
-nav a{margin-left:16px;text-decoration:none;color:#18352d;font-size:14px}
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
 .hero{
 background:linear-gradient(#0009,#0009),url('Scampi.png') center/cover;
 color:#fff;padding:90px 6%;text-align:center
