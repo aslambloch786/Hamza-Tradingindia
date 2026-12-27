@@ -1,53 +1,70 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HAMZA TRADING | Freshwater Scampi</title>
+<title>HAMZA TRADING | Freshwater Fish Supplier</title>
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#f8faf8;color:#18352d}
-header{padding:15px 6%;background:white;display:flex;justify-content:space-between;align-items:center}
-.logo{font:bold 22px Arial;color:#075b45}
-.logo span{color:#c6a34e}
-nav a{margin-left:14px;text-decoration:none;color:#18352d;font-size:13px}
-.hero{
-background:
-linear-gradient(rgba(0,0,0,.68),rgba(0,0,0,.68)),
-url('Scampi.png') center/cover no-repeat;
-color:#D4AF37;
-padding:65px 7%;
-text-align:center;
+header{
+background:white;padding:16px 6%;
+display:flex;justify-content:space-between;
+align-items:center;position:sticky;top:0;z-index:10;
+box-shadow:0 2px 10px #0001
 }
-.hero h1{font-size:clamp(35px,7vw,55px);line-height:1.2}
-.hero h1 span{color:#b08a35}
-.hero p{margin:20px auto;max-width:600px;line-height:1.8}
-.btn{display:inline-block;background:#e6c779;color:#17392e;padding:13px 22px;text-decoration:none;border-radius:6px;font-weight:bold;margin:7px}
-.section{padding:55px 7%;text-align:center}
+.logo{font-size:22px;font-weight:bold;color:#075b45}
+.logo span{color:#c6a34e}
+nav a{margin-left:16px;text-decoration:none;color:#18352d;font-size:14px}
+.hero{
+background:linear-gradient(#0009,#0009),url('Scampi.png') center/cover;
+color:#fff;padding:90px 6%;text-align:center
+}
+.hero h1{font-size:clamp(32px,6vw,52px);color:#e4c15e;margin:18px auto}
+.hero p{max-width:650px;margin:15px auto;line-height:1.8}
+.btn{
+display:inline-block;background:#e6c779;color:#17392e;
+padding:12px 20px;text-decoration:none;
+border-radius:6px;font-weight:bold;margin:6px
+}
+section{padding:55px 6%;text-align:center}
 h2{color:#075b45;font-size:30px;margin-bottom:15px}
 .gold{height:3px;width:50px;background:#c6a34e;margin:18px auto 25px}
-.intro{max-width:750px;margin:auto;color:#687a72;line-height:1.8}
-.hero-photo{width:100%;max-width:650px;height:330px;object-fit:cover;border-radius:12px;margin-top:30px;border:5px solid #ffffff50}
-.products{background:#f0f5f1}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}
-.card{background:white;padding:25px 12px;border-radius:10px;box-shadow:0 5px 18px #0000000b}
-.card h3{color:#075b45;margin:10px 0}
+.intro{max-width:750px;margin:0 auto;color:#687a72;line-height:1.8}
+.features,.products{
+display:grid;grid-template-columns:repeat(3,1fr);
+gap:16px;margin-top:30px
+}
+.card{
+background:white;padding:18px 14px;border-radius:12px;
+border:1px solid #e6dfc2;box-shadow:0 5px 15px #0000000d
+}
+.card img{
+width:100%;height:150px;object-fit:contain;
+border-radius:8px
+}
+.card h3{color:#075b45;margin:12px 0}
 .card p{font-size:13px;color:#687a72;line-height:1.6}
-.icon{font-size:30px}
-.contact{background:#e7f0eb;padding:55px 7%;text-align:center}
-.contact p{margin:10px;color:#586e64}
+.products{background:#f0f5f1}
+.features .card{padding:25px 15px}
+.contact{background:#e7f0eb}
+.contact p{margin:10px;color:#586e64;line-height:1.7}
 footer{background:#073d31;color:white;text-align:center;padding:22px}
 footer span{color:#e6c779}
 @media(max-width:600px){
 header{flex-direction:column;gap:12px}
-nav a{margin:0 7px}
-.grid{grid-template-columns:repeat(2,1fr)}
-.hero{padding:48px 6%}
-.hero-photo{height:250px}
+nav a{margin:0 6px;font-size:12px}
+.features,.products{grid-template-columns:repeat(2,1fr);gap:10px}
+.hero{padding:65px 5%}
+section{padding:40px 5%}
+h2{font-size:25px}
+.card{padding:12px 8px}
+.card img{height:110px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -62,59 +79,117 @@ nav a{margin:0 7px}
 
 <section class="hero" id="home">
 <p style="color:#e6c779;letter-spacing:3px">WELCOME TO HAMZA TRADING</p>
-<h1>Premium Large-Size<br><span>Freshwater Scampi</span></h1>
+<h1>Premium Large-Size Freshwater Scampi</h1>
 <p>Freshwater Scampi for Hotels, Restaurants and Wholesale Buyers. Quality-focused supply from Rajkot, Gujarat across India.</p>
 <a class="btn" href="#products">Explore Products</a>
 <a class="btn" href="#contact">Contact Us</a>
-
 </section>
 
-<section class="section" id="about">
+<section id="about">
 <h2>About Hamza Trading</h2>
 <div class="gold"></div>
-<p class="intro">Based in Madhapar, Rajkot, Gujarat, India. We focus on fresh and chilled freshwater fish products, with special attention to large-size Scampi for hotels, restaurants and bulk buyers.</p>
+<p class="intro">
+Based in Madhapar, Rajkot, Gujarat, India.
+We focus on fresh and chilled freshwater fish products,
+with special attention to large-size Scampi for hotels,
+restaurants and bulk buyers.
+</p>
 </section>
 
-<section class="section products" id="products">
+<section>
+<h2>Why Choose HAMZA TRADING?</h2>
+<div class="gold"></div>
+<div class="features">
+<div class="card">
+<h3>🐟 Fresh & Quality Fish</h3>
+<p>Fresh and quality-focused freshwater fish supply.</p>
+</div>
+<div class="card">
+<h3>🚚 Wholesale Supply</h3>
+<p>Wholesale freshwater fish supply across India.</p>
+</div>
+<div class="card">
+<h3>🤝 Hotel Support</h3>
+<p>Dedicated wholesale support for hotels and restaurants.</p>
+</div>
+</div>
+</section>
+
+<section class="products" id="products">
 <h2>Our Products</h2>
 <div class="gold"></div>
 <p class="intro">Contact us for current sizes, availability and wholesale rates.</p>
-<div class="grid">
+
+<div class="products">
+
 <div class="card">
-<img src="Large%20Scampi.png" alt="Large Freshwater Scampi" style="width:100%;height:150px;object-fit:contain;border-radius:8px;">
+<img src="Large%20Scampi.png" alt="Large Scampi">
 <h3>Large Scampi</h3>
-  
-  <p>Premium freshwater Prawns for hotel and restaurant supply.</p>
+<p>Premium freshwater prawns for hotel and restaurant supply.</p>
+<a class="btn" target="_blank" href="https://wa.me/918320267204?text=I%20want%20Large%20Scampi%20wholesale%20price">Enquire on WhatsApp</a>
 </div>
+
 <div class="card">
-<img src="Tilapia.png" alt="Freshwater Tilapia" style="width:100%;height:150px;object-fit:contain;border-radius:8px;">
+<img src="tilapia.png" alt="Tilapia">
 <h3>Tilapia</h3>
-<p>Freshwater fish wholesale supply.</p>
+<p>Freshwater Tilapia wholesale supply.</p>
+<a class="btn" target="_blank" href="https://wa.me/918320267204?text=I%20want%20Tilapia%20wholesale%20price">Enquire on WhatsApp</a>
 </div>
+
 <div class="card">
-<img src="Rohu.png" alt="Freshwater Rohu"
-style="width:100%;height:150px;object-fit:contain;">
+<img src="Rohu.png" alt="Rohu">
 <h3>Rohu</h3>
 <p>Freshwater Rohu fish supply.</p>
+<a class="btn" target="_blank" href="https://wa.me/918320267204?text=I%20want%20Rohu%20wholesale%20price">Enquire on WhatsApp</a>
 </div>
+
 <div class="card">
-  <img src="Katla.png" alt="Freshwater Katla"
-  style="width:100%;height:150px;object-fit:contain;border-radius:8px;">
-  <h3>Katla</h3>
-  <p>Freshwater Katla fish supply.</p>
+<img src="katla.png" alt="Katla">
+<h3>Katla</h3>
+<p>Freshwater Katla fish supply.</p>
+<a class="btn" target="_blank" href="https://wa.me/918320267204?text=I%20want%20Katla%20wholesale%20price">Enquire on WhatsApp</a>
 </div>
-<div class="card"><div class="icon">🐠</div><h3>Singara & Soll</h3><p>Freshwater fish varieties.</p></div>
-<div class="card"><div class="icon">🐟</div><h3>Murgal</h3><p>Freshwater Murgal fish supply.</p></div>
+
+<div class="card">
+<img src="Singara.png" alt="Singara">
+<h3>Singara</h3>
+<p>Freshwater Singara fish supply.</p>
+<a class="btn" target="_blank" href="https://wa.me/918320267204?text=I%20want%20Singara%20wholesale%20price">Enquire on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="Soll.png" alt="Soll">
+<h3>Soll</h3>
+<p>Freshwater Soll fish supply.</p>
+<a class="btn" target="_blank" href="https://wa.me/918320267204?text=I%20want%20Soll%20wholesale%20price">Enquire on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="Mirgal.png" alt="Mirgal">
+<h3>Mirgal</h3>
+<p>Freshwater Mirgal fish supply.</p>
+<a class="btn" target="_blank" href="https://wa.me/918320267204?text=I%20want%20Mirgal%20wholesale%20price">Enquire on WhatsApp</a>
+</div>
+
 </div>
 </section>
 
 <section class="contact" id="contact">
 <h2>Hotel & Restaurant Inquiry</h2>
 <div class="gold"></div>
-<p><b>HAMZA TRADING</b></p>
-<p>Madhapar, Rajkot, Gujarat, India</p>
-<p>Email: hamzatrading654@gmail.com</p>
-<a class="btn" href="mailto:hamzatrading654@gmail.com?subject=Scampi%20Wholesale%20Inquiry">Send Inquiry</a>
+<h3>HAMZA TRADING</h3>
+<p>
+Madhapar, Rajkot, Gujarat, India<br>
+Email: hamzatrading654@gmail.com<br>
+Phone: +91 83202 67204
+</p>
+
+<a class="btn" href="tel:+918320267204">Call Now</a>
+<a class="btn" target="_blank" href="https://wa.me/918320267204?text=Hello%20HAMZA%20TRADING,%20I%20want%20wholesale%20fish%20details.">WhatsApp Inquiry</a>
+
+<p><a href="https://www.hamzatradingindia.com">www.hamzatradingindia.com</a></p>
+
+<a class="btn" target="_blank" href="https://wa.me/918320267204?text=Hello,%20I%20want%20to%20make%20a%20wholesale%20inquiry.">Send Inquiry</a>
 </section>
 
 <footer>
