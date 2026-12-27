@@ -214,6 +214,109 @@ footer {
   letter-spacing: 0.4px;
 }
 
+/* HAMZA TRADING - LUXURY BRAND DESIGN */
+
+body {
+  background: #f5f7f3;
+  color: #123b30;
+  font-family: Georgia, serif;
+}
+
+header {
+  background: #082f25;
+  color: #ffffff;
+  padding: 18px 5%;
+}
+
+.logo span {
+  color: #e6c779;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #e6c779;
+}
+
+.hero {
+  min-height: 450px;
+  background:
+    linear-gradient(#001b16a8,#001b16a8),
+    url('Scampi.png') center/cover;
+}
+
+.hero h1 {
+  color: #f1d58b;
+  font-size: clamp(32px,5vw,55px);
+  max-width: 900px;
+}
+
+section h2 {
+  color: #075b45;
+  font-size: 30px;
+}
+
+.gold {
+  background: linear-gradient(
+    90deg,#b68b36,#f4df9c,#b68b36
+  );
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #dfd2a7;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 8px 25px #123b3010;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 14px 30px #123b3025;
+}
+
+.card img {
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+.btn {
+  background: linear-gradient(
+    135deg,#f5dfa0,#c49b42
+  );
+  color: #073d30;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.contact {
+  background: #e7efe9;
+}
+
+footer {
+  background: #062f25;
+  color: #e6c779;
+}
+
+@media(max-width:600px) {
+  .hero {
+    min-height: 380px;
+  }
+
+  .features,.products {
+    grid-template-columns: repeat(2,1fr);
+    gap: 12px;
+  }
+
+  .card {
+    padding: 12px;
+  }
+}
+
 </style>
 </head>
 
