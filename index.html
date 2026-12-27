@@ -85,6 +85,45 @@ h2{font-size:25px}
 .card img{height:110px}
 }
 </style>
+
+details {
+  margin: 12px 0;
+  text-align: center;
+}
+
+details summary {
+  list-style: none;
+  cursor: pointer;
+  background: #f0d58c;
+  color: #075b45;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+details summary::before {
+  content: "＋ ";
+}
+
+details[open] summary::before {
+  content: "− ";
+}
+
+details summary:hover {
+  background: #e6c779;
+}
+
+details p {
+  background: #f7faf7;
+  padding: 8px;
+  border-radius: 6px;
+  margin: 6px 0;
+}
 </head>
 
 <body>
